@@ -1,0 +1,3 @@
+# rmdir
+
+Usuwa pusty katalog.
