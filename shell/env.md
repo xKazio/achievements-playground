@@ -1,0 +1,3 @@
+# env
+
+Pokazuje zmienne środowiskowe.
