@@ -1,0 +1,3 @@
+# chown
+
+Zmienia właściciela pliku.
